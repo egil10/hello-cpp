@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+out/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.dll
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+
+# Ninja
+.ninja_deps
+.ninja_log
+build.ninja
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+*.user
+
+# vcpkg
+vcpkg_installed/
